@@ -121,9 +121,10 @@ sequenceDiagram
     ML Model-->>Backend: prediction, confidence
     Backend-->>Frontend: JSON response
     Frontend-->>User: Display species
-    ```
+```
 
-Component Breakdown
+## Component Breakdown
+
 Component	Technology	Port	Purpose
 Frontend	React 18 + TypeScript	3000	User interface, form validation
 Backend	FastAPI + Uvicorn	8001	REST API, model serving
@@ -133,7 +134,9 @@ API Tests	pytest + requests	N/A	Backend validation
 E2E Tests	Playwright	N/A	Browser automation
 CLI Tests	pytest + subprocess	N/A	CLI validation
 Load Tests	Locust	8089	Performance testing
-🚀 Quick Start
+
+## 🚀 Quick Start
+
 Prerequisites
 Ensure you have the following installed:
 
