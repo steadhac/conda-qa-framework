@@ -103,7 +103,7 @@ graph TB
     style API fill:#009688
     style Model fill:#FF6F00
     style CLI fill:#4CAF50
-    ```
+```
 
 Data Flow
 ``` bash
