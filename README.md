@@ -99,7 +99,7 @@ graph TB
     CLITest -->|Subprocess| CLI
     Perf -->|Load Simulation| API
     
-    style UI fill:#61DAFB
+    style UI fill:#1565C0
     style API fill:#009688
     style Model fill:#FF6F00
     style CLI fill:#4CAF50
